@@ -1,0 +1,14 @@
+{
+  "commands.autorun.disable": "Pinapatay ang Auto-Run",
+  "commands.autorun.enable": "Binubuksan ang Auto-Run",
+  "config.autorun.alwaysSprint": "Palaging mag-sprint",
+  "config.autorun.alwaysSprint.description": "Palaging mag-sprint habang nakabukas ang Auto-Run",
+  "config.autorun.autoJump.description": "I-enable ang Auto-Jump habang nakabukas ang Auto-Run",
+  "config.autorun.general": "Pangkalahatan",
+  "config.autorun.persistAutoRun": "Panatilihin ang Auto-Run",
+  "config.autorun.persistAutoRun.description": "Panatilihing nakabukas ang Auto-Run kahit lumipat ng dimension, server, o mag-respawn",
+  "config.autorun.showMessage": "Ipakita ang mensahe",
+  "config.autorun.showMessage.description": "Magpakita ng mensahe kapag binuksan o pinatay ang Auto-Run",
+  "key.autorun.toggle": "I-toggle ang Auto-Run",
+  "title.autorun.config": "Auto-Run"
+}
