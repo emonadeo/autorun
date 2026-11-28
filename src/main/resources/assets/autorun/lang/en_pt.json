@@ -1,0 +1,14 @@
+{
+  "commands.autorun.disable": "Droppin' anchor on Auto-Run",
+  "commands.autorun.enable": "Hoistin' the sails for Auto-Run",
+  "config.autorun.alwaysSprint": "Always full sail",
+  "config.autorun.alwaysSprint.description": "Always sprint at full sail while Auto-Run be active",
+  "config.autorun.autoJump.description": "Enable Auto-Jump while Auto-Run be active",
+  "config.autorun.general": "Captain's Orders",
+  "config.autorun.persistAutoRun": "Keep Auto-Run afloat",
+  "config.autorun.persistAutoRun.description": "Keep Auto-Run toggled across realms, servers, and respawns",
+  "config.autorun.showMessage": "Show scroll",
+  "config.autorun.showMessage.description": "Show a scroll in chat when Auto-Run be toggled",
+  "key.autorun.toggle": "Toggle Auto-Run",
+  "title.autorun.config": "Auto-Run"
+}
